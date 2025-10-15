@@ -1,0 +1,40 @@
+:root{
+  --murphys-green:#165b33;
+  --murphys-green-dark:#114527;
+  --cream:#f4f4f0;
+}
+
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;}
+.bg-murphys{background-color:var(--murphys-green);}
+
+.navbar .nav-link{font-weight:500;}
+.navbar .nav-link:hover,.navbar .nav-link:focus{opacity:.9; text-decoration:underline;}
+
+.brand-logo{max-height:56px; height:auto; width:auto; display:block;}
+
+.skip-link{position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden;}
+.skip-link:focus{position:static; width:auto; height:auto; margin:8px; padding:.25rem .5rem; background:#fff; color:#000; border-radius:.25rem;}
+
+.hero{
+  position:relative;
+  min-height:70svh;
+  background:url('/hero.jpg') center/cover no-repeat fixed;
+  display:flex; align-items:center; justify-content:center; text-align:center; color:#fff;
+}
+.hero::after{content:""; position:absolute; inset:0; background:rgba(0,0,0,.45);}
+.hero .hero-content{position:relative; z-index:1; max-width:1100px;}
+.hero h1,.hero h2,.hero h3{text-shadow:0 2px 6px rgba(0,0,0,.6);}
+.hero h1{font-size:clamp(1.6rem,3.2vw + 1rem,3rem); font-weight:800;}
+.hero h2{font-size:clamp(1.1rem,2.2vw + .6rem,2rem); font-weight:700;}
+.hero h3{font-size:clamp(1rem,1.8vw + .6rem,1.5rem); font-weight:600;}
+
+.hours{background:var(--murphys-green); color:var(--cream);}
+.card-ghost{background:transparent; border:1px solid rgba(255,255,255,.25); border-radius:1rem;}
+.card-ghost .card-title{color:#fff;}
+.icon-link{display:inline-flex; align-items:center; gap:.4rem; color:#fff; text-decoration:none;}
+.icon-link:hover,.icon-link:focus{opacity:.85; text-decoration:underline;}
+
+.footer{background:var(--murphys-green-dark); color:var(--cream);}
+
+/* hidden H1 helper */
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
